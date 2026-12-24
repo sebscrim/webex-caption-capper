@@ -3,13 +3,11 @@ simply open firefox, go to the console, and run this spiffy command and it shall
 ## Files
 
 ```
-firefox/webex-caption-capper-firefox-watcher.txt   <- use this one
-firefox/webex-caption-capper-firefox.txt           (older one-shot version)
-chrome/webex-caption-capper-chrome-watcher.txt     <- use this one
-chrome/webex-caption-capper-chrome.txt             (older one-shot version)
+webex-caption-capper-watcher.txt   <- use this one
+webex-caption-capper.txt           (older one-shot version)
 ```
 
-The Firefox and Chrome copies are the same script. The watcher is the version that gets updated from now on; the one-shot version is kept as-is.
+The same script works in Firefox and Chrome. The watcher is the version that gets updated from now on; the one-shot version is kept as-is.
 
 ## Chrome: pick the meeting frame first
 
